@@ -1,5 +1,5 @@
 fastapi==0.115.2
-uvicorn[standard]==0.23.2
+uvicorn==0.23.2
 SQLAlchemy==2.0.28
 bcrypt==4.0.1
 PyJWT==2.8.0
